@@ -23,23 +23,18 @@ No build step. No framework. Open `index.html` locally, or deploy the repo as-is
 - **GitHub Pages:** Repo Settings → Pages → Deploy from a branch → `main` / `/ (root)`. The site is live at `https://<owner>.github.io/city-church-project/`.
 - **Vercel / Netlify / Cloudflare Pages:** import this repo, no build command, publish directory is the repo root.
 
-## Forms
+## Forms and links
 
-The site has three calls to action, all in `index.html` with handling in `js/main.js`:
-
-- **Book a Call** — name, email, church/ministry, topic, notes
-- **Sign Up to Partner** — name, email, interest, city
-- **Newsletter** — first name + email, at the bottom of the page
-
-They are prepared, not yet live. In `js/main.js`, set `FORM_ENDPOINTS` (`call`, `signup`, `newsletter`) to real endpoints — Formspree / Netlify Forms for call + signup, ConvertKit / Mailchimp / Buttondown / Resend for the newsletter — then test one submission of each. Until then, submitting shows plainly that the form isn't connected yet and nothing is sent.
+- **Book a Call** — name, email, church/ministry, topic, notes (in `index.html`, handled in `js/main.js`). Prepared, not yet live — set `FORM_ENDPOINTS.call` in `js/main.js` to a real endpoint (Formspree / Netlify Forms) and test one submission. Until then, submitting shows plainly that the form isn't connected yet and nothing is sent.
+- **Sign Up to Partner** — name, email, interest, city. Same: prepared, not live until `FORM_ENDPOINTS.signup` is set.
+- **Give** — live: links to the Zeffy donation form at https://www.zeffy.com/en-US/donation-form/donate-to-mobilize-the-church (hero button, Partner form, footer).
+- **Newsletter** — live: links to the Mailchimp signup at http://eepurl.com/ikdG8D (Connect card + bottom section). There is no on-page newsletter form anymore; `FORM_ENDPOINTS.newsletter` is unused.
 
 ## Still needed before public launch
 
 - Podcast URL (the Connect card currently says "Coming soon")
-- Newsletter provider + list, and form endpoints (above)
-- Contact email / phone / location (none in the source document)
+- Contact email / domain (a CCP email is being set up; Book a Call + Partner forms will send there once it exists)
 - Fiscal-sponsorship terms, eligibility, and application steps (not in the source — deliberately not stated on the page yet)
-- Nonprofit legal name, EIN, and 501(c)(3) wording, if a Give button is ever added (no donation platform is named in the source, so none is published)
 - Domain, if you want one instead of the GitHub Pages address
 
 ## Source
