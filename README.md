@@ -7,13 +7,15 @@ Tagline: **One Body. One Mission. One Kingdom.**
 ## Structure
 
 ```
-index.html            # The whole one-page site
+index.html            # The one-page site (incl. Projects section)
+warming-shelter.html  # Monroe County Warming Shelter Initiative landing page
 css/styles.css        # Design system (gold #E9A664 from the logo, cream, navy)
 js/main.js            # Nav, scrollspy, What We Do tabs, reveal, forms
 assets/
-  logo-full-cream.png # Full logo, as used in the hero
-  logo-mark-cream.png # Logo mark, as used in the header/footer
-  jamie-lindsay.jpg   # Founder photo
+  logo-full-cream.png     # Full logo, as used in the hero
+  logo-mark-cream.png     # Logo mark, as used in the header/footer
+  jamie-lindsay.jpg       # Founder photo
+  city-of-monroe-logo.png # City of Monroe partner logo (use unaltered, on white/cream)
 ```
 
 No build step. No framework. Open `index.html` locally, or deploy the repo as-is.
@@ -28,14 +30,19 @@ No build step. No framework. Open `index.html` locally, or deploy the repo as-is
 - **Book a Call** — name, email, church/ministry, topic, notes (in `index.html`, handled in `js/main.js`). Prepared, not yet live — set `FORM_ENDPOINTS.call` in `js/main.js` to a real endpoint (Formspree / Netlify Forms) and test one submission. Until then, submitting shows plainly that the form isn't connected yet and nothing is sent.
 - **Sign Up to Partner** — name, email, interest, city. Same: prepared, not live until `FORM_ENDPOINTS.signup` is set.
 - **Give** — live: links to the Zeffy donation form at https://www.zeffy.com/en-US/donation-form/donate-to-mobilize-the-church (hero button, Partner form, footer).
+- **Warming Shelter Give** — live: Zeffy campaign at https://www.zeffy.com/en-US/donation-form/help-provide-warmth-safety-and-hope-this-winter, linked from the Projects section and embedded on `warming-shelter.html` (Jamie's embed code, with a link-button fallback).
 - **Newsletter** — live: links to the Mailchimp signup at http://eepurl.com/ikdG8D (Connect card + bottom section). There is no on-page newsletter form anymore; `FORM_ENDPOINTS.newsletter` is unused.
+
+## Projects
+
+- **Monroe County Warming Shelter Initiative** — Dec 15–Mar 30, seven nights a week, 10:00 PM–6:00 AM. City Church Project leads coordination/administration/staffing/daily operations; MCOP is fiduciary partner; City of Monroe is a municipal partner (logo permission confirmed by email Dec 11, 2026 — use unaltered on white/cream). Shelter locations/addresses were NOT in Jamie's Dec 11 email and are deliberately not stated yet — add them as soon as they're confirmed, people need to know where to go.
 
 ## Still needed before public launch
 
 - Podcast URL (the Connect card currently says "Coming soon")
-- Contact email / domain (a CCP email is being set up; Book a Call + Partner forms will send there once it exists)
+- Contact email (Book a Call + Partner forms will send there once it exists)
 - Fiscal-sponsorship terms, eligibility, and application steps (not in the source — deliberately not stated on the page yet)
-- Domain, if you want one instead of the GitHub Pages address
+- Custom domain: **thecitychurchproject.org** (GoDaddy). Launch sequence: set GoDaddy DNS first (A records for @ → 185.199.108.153 / .109.153 / .110.153 / .111.153, CNAME www → bc16.github.io), then add the custom domain in GitHub Pages settings (creates `CNAME`) and enable HTTPS. Do not push a `CNAME` file before DNS is set or the github.io address will redirect to a domain that doesn't resolve yet.
 
 ## Source
 
