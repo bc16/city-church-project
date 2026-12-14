@@ -35,7 +35,7 @@ No build step. No framework. Open `index.html` locally, or deploy the repo as-is
 
 ## Projects
 
-- **Monroe County Warming Shelter Initiative** — Dec 15–Mar 30, seven nights a week, 10:00 PM–6:00 AM. City Church Project leads coordination/administration/staffing/daily operations; MCOP is fiduciary partner; City of Monroe is a municipal partner (logo permission confirmed by email Dec 11, 2026 — use unaltered on white/cream). Shelter locations/addresses were NOT in Jamie's Dec 11 email and are deliberately not stated yet — add them as soon as they're confirmed, people need to know where to go.
+- **Monroe County Warming Shelter Initiative** — Dec 15–Mar 30, seven nights a week, 10:00 PM–6:00 AM. City Church Project leads coordination/administration/staffing/daily operations; MCOP is fiduciary partner; City of Monroe is a municipal partner (logo permission confirmed by email Dec 11, 2026 — use unaltered on white/cream). **Shelter sites are not yet defined (confirmed Dec 13) — the site says "shelter sites coming soon" and locations will be announced as soon as they're confirmed. Do not state locations until Jamie/Bradley provides them.** Jamie has a volunteer Google Form; the link is pending from Bradley — swap the "Partner or Volunteer" buttons to that form when it arrives (they point at the Partner form in the meantime).
 
 ## Still needed before public launch
 
