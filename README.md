@@ -47,3 +47,5 @@ No build step. No framework. Open `index.html` locally, or deploy the repo as-is
 ## Source
 
 Content — mission, vision, the four What We Do pillars (Fiscal Sponsorship, Shared Kingdom Purpose, Supportive Services, Biblical Teaching), and founder Jamie Lindsay's bio — comes from the Website Content document provided for this project. Gold `#E9A664` is sampled from the logo itself.
+
+Partner logos live on each project's own page only, with no role labels under them (Jamie's direction, Dec 15). The homepage Projects section is a teaser with a Learn More button per project — logos there would read as supporting every project, including ones those partners never agreed to.
