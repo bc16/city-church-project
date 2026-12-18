@@ -27,7 +27,7 @@ No build step. No framework. Open `index.html` locally, or deploy the repo as-is
 
 ## Forms and links
 
-- **Book a Call** — name, email, church/ministry, topic, notes (in `index.html`, handled in `js/main.js`). Prepared, not yet live — set `FORM_ENDPOINTS.call` in `js/main.js` to a real endpoint (Formspree / Netlify Forms) and test one submission. Until then, submitting shows plainly that the form isn't connected yet and nothing is sent.
+- **Talk With Us** — name, email, church/ministry, topic, notes (in `index.html`, handled in `js/main.js`). Prepared, not yet live — set `FORM_ENDPOINTS.call` in `js/main.js` to a real endpoint (Formspree / Netlify Forms) and test one submission. Until then, submitting shows plainly that the form isn't connected yet and nothing is sent.
 - **Sign Up to Partner** — name, email, interest, city. Same: prepared, not live until `FORM_ENDPOINTS.signup` is set.
 - **Give** — live: links to the Zeffy donation form at https://www.zeffy.com/en-US/donation-form/donate-to-mobilize-the-church (hero button, Partner form, footer).
 - **Warming Shelter Give** — live: Zeffy campaign at https://www.zeffy.com/en-US/donation-form/help-provide-warmth-safety-and-hope-this-winter, linked from the Projects section and embedded on `warming-shelter.html` (Jamie's embed code, with a link-button fallback).
@@ -40,7 +40,7 @@ No build step. No framework. Open `index.html` locally, or deploy the repo as-is
 ## Still needed before public launch
 
 - Podcast URL (the Connect card currently says "Coming soon")
-- Contact email (Book a Call + Partner forms will send there once it exists)
+- Contact email (Talk With Us + Partner forms will send there once it exists)
 - Fiscal-sponsorship terms, eligibility, and application steps (not in the source — deliberately not stated on the page yet)
 - Custom domain: **thecitychurchproject.org** (GoDaddy). Launch sequence: set GoDaddy DNS first (A records for @ → 185.199.108.153 / .109.153 / .110.153 / .111.153, CNAME www → bc16.github.io), then add the custom domain in GitHub Pages settings (creates `CNAME`) and enable HTTPS. Do not push a `CNAME` file before DNS is set or the github.io address will redirect to a domain that doesn't resolve yet.
 
